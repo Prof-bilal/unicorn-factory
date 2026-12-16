@@ -7,7 +7,9 @@ billion-dollar pitch deck, investor verdict, fake TAM, fake valuation, and a
 
 > Every terrible idea is a billion-dollar opportunity. You just need better marketing.
 
-**Live demo:** `npm run dev` → http://localhost:5173
+**Live:** https://prof-bilal.github.io/unicorn-factory/
+
+Local dev: `npm run dev` → http://localhost:5173
 
 ## Stack
 
